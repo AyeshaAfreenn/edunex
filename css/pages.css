@@ -1,0 +1,15 @@
+.page { padding-block: 110px 72px; min-height: 80vh; outline: none; }
+.page[hidden] { display: none; }
+body.paged :is(main, .nav-pill) { display: none; }
+body.paged .nav-links a.active { color: var(--muted); }
+.page h1 { font-size: clamp(1.8rem, 4vw, 2.7rem); line-height: 1.2; margin: 14px 0 8px; }
+.page h2 { font-size: 1.3rem; margin: 36px 0 14px; }
+.page .hero-row { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
+.page .hero-row img { width: 220px; border-radius: var(--radius); }
+.page ul { padding-left: 20px; list-style: disc; }
+.page .row { background: var(--surface); }
+.page summary { cursor: pointer; font-weight: 600; }
+.page details > * + * { margin-top: 10px; }
+.page .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 14px; }
+.page .grid2 .row { margin: 0; }
+.instructor { cursor: pointer; }
