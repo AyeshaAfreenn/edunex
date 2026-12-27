@@ -85,7 +85,7 @@
   function labelTheme() {
     const light = document.documentElement.dataset.theme === 'light';
     themeBtn.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
-    $('meta[name="theme-color"]').content = light ? '#FFFFFF' : '#080B18';
+    $('meta[name="theme-color"]').content = light ? '#FEFDF9' : '#171935';
   }
   themeBtn.addEventListener('click', () => {
     const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';

@@ -195,7 +195,7 @@
   }
 
   /* ---------- Colour themes ---------- */
-  const ACCENTS = { blue: 'Corporate blue', emerald: 'Emerald', original: 'Purple and teal' };
+  const ACCENTS = { blue: 'Corporate blue', emerald: 'Emerald', original: 'Pastel lavender' };
   $('#accentBtn').addEventListener('click', () => {
     const keys = Object.keys(ACCENTS), root = document.documentElement;
     const next = keys[(keys.indexOf(root.dataset.accent) + 1) % keys.length];

@@ -541,3 +541,27 @@ th, td { border-bottom: 1px solid var(--line); padding: 10px 8px; text-align: le
   :is(#instructors, #workshops) .three-grid > :nth-child(3) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 12px); }
 }
 @media (prefers-reduced-motion: reduce) { .beams { display: none; } }
+
+/* ---------- 16. Pastel palette: #FADCFE #C7F3F6 #FEFDF9 #A4C6E9 #838BCC #B8AEE3 ---------- */
+:root[data-accent="original"] { --purple: #535AA8; --cyan: #3F6F9F; }
+:root[data-theme="light"][data-accent="original"] {
+  --bg: #FEFDF9; --bg-2: #F6F1FD; --surface: #FFFFFF; --line: #DCD6F1; --text: #23264A; --muted: #50547A;
+}
+:root[data-theme="dark"][data-accent="original"] {
+  --bg: #171935; --bg-2: #1F2244; --surface: #262A52; --line: #3D4275; --text: #FEFDF9; --muted: #C3C6E4;
+  --purple: #B8AEE3; --cyan: #A4C6E9;
+}
+[data-accent="original"] .btn-shimmer { background-image: linear-gradient(110deg, #535AA8, #6A63AE 45%, #3F6F9F); color: #fff; }
+[data-theme="light"][data-accent="original"] .hero { background: linear-gradient(160deg, #B8AEE3 0%, #FADCFE 30%, #FEFDF9 58%, #C7F3F6 100%); }
+[data-theme="light"][data-accent="original"] .section.alt { background: linear-gradient(180deg, #F3EFFC, #E9F9FB); }
+[data-theme="light"][data-accent="original"] :is(.stats, .newsletter) { background: linear-gradient(180deg, #FEFDF9, #FCEFFE); }
+[data-theme="light"][data-accent="original"] .footer { background: linear-gradient(180deg, #E4DFF6, #D5E4F5); }
+[data-theme="light"][data-accent="original"] .word { background-image: linear-gradient(90deg, #2F336B, #535AA8, #3F6F9F, #6A55A0, #2F336B); }
+[data-theme="light"][data-accent="original"] .cta { background: linear-gradient(135deg, #B8AEE3, #FADCFE 45%, #C7F3F6); color: #23264A; }
+[data-theme="light"][data-accent="original"] .cta p { color: #3B3F66; }
+[data-theme="light"][data-accent="original"] .cta .btn { background: #535AA8; color: #fff; }
+[data-theme="light"][data-accent="original"] .wave path { fill: #838BCC; }
+progress { appearance: none; border: 0; border-radius: 99px; overflow: hidden; background: var(--line); }
+progress::-webkit-progress-bar { background: var(--line); }
+progress::-webkit-progress-value { background: linear-gradient(90deg, #838BCC, #A4C6E9); }
+progress::-moz-progress-bar { background: #838BCC; }
